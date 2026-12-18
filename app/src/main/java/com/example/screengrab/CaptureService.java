@@ -43,7 +43,7 @@ public class CaptureService extends Service {
         if (intent == null) return START_STICKY;
         int resultCode = intent.getIntExtra("resultCode", -1);
         Intent data = intent.getParcelableExtra("data");
-        if (resultCode == -1 || data == null) return START_STOP_STICKY;
+        if (resultCode == -1 || data == null) return START_NOT_STICKY;
 
         startCapture(resultCode, data);
         return START_STICKY;
