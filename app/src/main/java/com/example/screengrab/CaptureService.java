@@ -68,7 +68,7 @@ public class CaptureService extends Service {
 
         int resultCode = intent.getIntExtra(EXTRA_RESULT_CODE, -1);
         Intent data = intent.getParcelableExtra(EXTRA_RESULT_DATA);
-        if (resultCode != RESULT_OK || data == null) {
+        if (resultCode != android.app.Activity.RESULT_OK || data == null) {
             startupFailed = true;
             updateNotification(getString(R.string.notification_capture_failed));
             stopSelf();
