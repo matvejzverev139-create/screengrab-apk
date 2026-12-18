@@ -1,3 +1,32 @@
 <resources>
     <string name="app_name">ScreenGrab</string>
+    <string name="logo_letters">SG</string>
+    <string name="header_subtitle">Your screen, on your terms</string>
+    <string name="section_connection">Telegram connection</string>
+    <string name="connection_description">Create a bot with BotFather, start its private chat, then enter your token and chat ID. Send /screenshot to the bot for a fresh image.</string>
+    <string name="bot_token_label">BOT TOKEN</string>
+    <string name="bot_token_hint">Paste token from BotFather</string>
+    <string name="chat_id_label">YOUR CHAT ID</string>
+    <string name="chat_id_hint">For example: 123456789</string>
+    <string name="credentials_note">The token is encrypted and stored on this device. Commands from other chat IDs are ignored.</string>
+    <string name="save_settings">Save settings</string>
+    <string name="capture_idle">Ready. Save your bot details, then start screen sharing.</string>
+    <string name="capture_running">Screen sharing is active. Send /screenshot to your bot.</string>
+    <string name="start_capture">Start screen sharing</string>
+    <string name="stop_capture">Stop sharing</string>
+    <string name="privacy_note">Android will ask you to allow screen capture. A persistent notification stays visible while sharing is active.</string>
+    <string name="credentials_unavailable">Could not read the saved token. Save your bot details again.</string>
+    <string name="enter_both_credentials">Enter both the bot token and chat ID, or leave both empty.</string>
+    <string name="invalid_credentials">Check the bot token and numeric chat ID, then try again.</string>
+    <string name="settings_saved">Settings saved securely on this device.</string>
+    <string name="credentials_save_failed">Could not save credentials securely.</string>
+    <string name="notifications_required">Allow notifications so the active screen-sharing service remains visible.</string>
+    <string name="capture_starting">Waiting for Android screen-capture permission...</string>
+    <string name="capture_permission_denied">Screen capture was not started. Allow it in the Android prompt to continue.</string>
+    <string name="capture_stopped">Screen sharing stopped.</string>
+    <string name="notification_channel_name">Screen sharing</string>
+    <string name="notification_starting">Preparing screen sharing</string>
+    <string name="notification_capture_active">Screen sharing active</string>
+    <string name="notification_capture_failed">Could not start screen sharing</string>
+    <string name="notification_bot_settings_failed">Screen sharing active; check saved bot settings</string>
 </resources>
